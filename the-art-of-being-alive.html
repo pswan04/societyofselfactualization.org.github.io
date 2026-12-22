@@ -134,6 +134,34 @@ button:disabled{opacity:.45;cursor:default}
 .how li:before{content:counter(s);position:absolute;left:0;top:0;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--accent);color:var(--on);font:500 1.2rem/2.5rem Lora,Georgia,serif;text-align:center}
 .how b{display:block;font:400 1.35rem/1.35 Lora,Georgia,serif;margin-bottom:.3rem;padding-top:.3rem}
 .fill{font-size:1.8rem;margin:4rem 0 .8rem}
+.reach{border-bottom:1px solid var(--heroline)}
+.reach .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.reach h2{font-size:clamp(2.3rem,5.5vw,3.6rem);font-style:italic}
+.reach p{font-size:1.1rem}
+.card{position:relative;padding:clamp(1.6rem,4vw,2.8rem);border-radius:28px;border:1px solid var(--heroline);background:linear-gradient(150deg,rgba(255,185,176,.16),rgba(255,185,176,.04) 60%)}
+.card fieldset{border:0;margin:0 0 1.4rem;padding:0}
+.card legend{padding:0;margin-bottom:.7rem;color:var(--heromute)}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem}
+.pick label{margin:0;font:inherit;font-size:.95rem;position:relative;cursor:pointer}
+.pick input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.pick span{display:block;padding:.55rem 1.1rem;border:1px solid var(--ring);border-radius:999px;transition:background .2s,color .2s}
+.pick input:checked+span{background:var(--herogold);border-color:var(--herogold);color:#4A0F2E}
+.pick input:focus-visible+span{outline:2px solid var(--herogold);outline-offset:3px}
+.float{position:relative;margin-bottom:1.3rem}
+.float input,.float textarea{display:block;width:100%;font:inherit;color:var(--heroink);background:transparent;border:0;border-bottom:1px solid var(--ring);border-radius:0;padding:1.6rem 0 .6rem;min-height:3.6rem;outline:0;transition:border-color .2s,box-shadow .2s}
+.float textarea{min-height:8rem;resize:vertical}
+.float input:focus,.float textarea:focus{border-color:var(--herogold);box-shadow:0 1px 0 var(--herogold)}
+.float label{position:absolute;left:0;top:1.5rem;margin:0;font:inherit;color:var(--heromute);pointer-events:none;transform-origin:0 0;transition:transform .2s,color .2s}
+.float :focus+label,.float :not(:placeholder-shown)+label{transform:translateY(-1.4rem) scale(.8);color:var(--herogold)}
+.card .main{width:100%;min-height:54px;font-size:1.05rem;transition:background .2s}
+.card .main:hover{background:var(--heroink)}
+#sent{margin:.9rem 0 0;min-height:1.6rem;font-size:.95rem}
+.thanks{text-align:center;padding:2rem 0;outline:0!important}
+.thanks svg{width:120px;height:120px}
+.thanks h3{font-size:2rem;font-style:italic;margin:1rem 0 .6rem}
+.thanks p{margin:0 auto}
+@media (max-width:760px){.reach .wrap{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.float label,.pick span,.card .main{transition:none}}
 .end{text-align:center}
 .end blockquote{margin:0 auto 2rem;max-width:18ch;font-size:clamp(2rem,6vw,3.6rem);line-height:1.15}
 .end p{margin-inline:auto}
@@ -341,12 +369,35 @@ button:disabled{opacity:.45;cursor:default}
   <blockquote>I am a creative, courageous, resilient leader.</blockquote>
   <p class="sign">Karen Fowler</p>
 </div></section>
+
+<section class="dark reach" id="write"><div class="wrap">
+  <div>
+    <h2>What is your lifestyle saying?</h2>
+    <p>Tell us what is on your heart. Share your perfect day, ask about the journey, or simply say hello.</p>
+  </div>
+  <div class="card" id="card">
+    <form id="contact" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="ACCESS_KEY_GOES_HERE">
+      <input type="hidden" name="subject" value="New message from The Art of Being Alive">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <fieldset><legend>What brings you here?</legend><div class="pick">
+        <label><input type="radio" name="topic" value="Just saying hello" checked><span>Just saying hello</span></label>
+        <label><input type="radio" name="topic" value="My perfect day"><span>My perfect day</span></label>
+        <label><input type="radio" name="topic" value="I'm curious about the journey"><span>I'm curious about the journey</span></label>
+      </div></fieldset>
+      <div class="float"><input id="c-name" name="name" placeholder=" " required maxlength="100" autocomplete="name"><label for="c-name">Your name</label></div>
+      <div class="float"><input id="c-email" name="email" type="email" placeholder=" " required maxlength="200" autocomplete="email"><label for="c-email">Your email</label></div>
+      <div class="float"><textarea id="c-msg" name="message" placeholder=" " required maxlength="4000"></textarea><label for="c-msg">Your message</label></div>
+      <button class="main" type="submit">Send my message</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</div></section>
 </main>
 
 <footer class="dark end"><div class="wrap">
   <blockquote>My lifestyle is my message to the world.</blockquote>
   <p><a class="follow" href="https://www.instagram.com/agr8fulheart/" target="_blank" rel="noopener">Follow @agr8fulheart on Instagram</a></p>
-  <p>What is your lifestyle saying? Write to us at <a href="mailto:societyofselfactualization@zohomail.com" style="overflow-wrap:anywhere">societyofselfactualization@zohomail.com</a>.</p>
   <p style="margin-bottom:0"><a href="https://societyofselfactualization.org/">Visit The Society of Self Actualization</a></p>
 </div></footer>
 
@@ -408,6 +459,19 @@ function walk(){
 }
 let due=0;const soon=()=>{if(!due)due=requestAnimationFrame(()=>{due=0;walk()})};
 addEventListener("scroll",soon,{passive:true});addEventListener("resize",soon);walk();
+
+// Contact form
+$("contact").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const f=e.target,b=f.querySelector("button"),data=new FormData(f);
+  b.disabled=true;$("sent").textContent="Sending…";
+  try{
+    const res=await fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:data});
+    if(!(await res.json()).success)throw 0;
+    $("card").innerHTML=`<div class="thanks" tabindex="-1" role="status"><svg viewBox="-200 -200 400 400" aria-hidden="true">${petal(192,62,0,"#D05F86")+petal(120,42,22.5,"#EE93A8")+petal(72,26,0,"#FFB9B0")}</svg><h3>Thank you for reaching out</h3><p>Your message is on its way to us.</p></div>`;
+    $("card").firstChild.focus();
+  }catch(err){$("sent").textContent="That didn't send. Please try again in a moment.";b.disabled=false}
+});
 
 const ways=[
 ["Creative","Treating your life as something you make. When the usual way doesn't fit, you invent another."],
