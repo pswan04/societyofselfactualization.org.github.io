@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Art of Being Alive</title>
+<meta name="claude:search" content="A page that explains a personal declaration called The Art of Being Alive: self-love, self-care and the freedom to thrive. Told as one woman's twelve-week journey: a spiral of beads fills as visitors scroll from week 1 to week 12. They read plain definitions of each idea, compose their own perfect day, and count 80 classes and 10 check-ins. Blush, rose and deep berry with a blossom of eight petals, set in Lora. Also a personal manifesto, vision statement or goal tracker.">
+<meta name="description" content="Self-love, self-care and the freedom to thrive. A personal declaration, explained idea by idea.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Work+Sans:wght@400;500&display=swap">
+<style>
+/* Rose, berry and blush. Type matches the Society's home page */
+:root{color-scheme:light;--bg:#FDF1F3;--ink:#3B1228;--mute:#7A4760;--accent:#A3275C;--gold:#C2416F;--line:#E8BFCB;--field:#F8DDE4;--on:#FFF4F5;--hero:#6B1742;--heroink:#FFF1F1;--heromute:#F6D3DC;--herogold:#FFB9B0;--heroline:#96426A;--ring:#D08AA6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#260B1A;--ink:#FCE6EB;--mute:#D9A5B8;--accent:#F59BB8;--gold:#FF9FB2;--line:#5E2A46;--field:#351225;--on:#2B0A1B;--hero:#4A0F2E;}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#260B1A;--ink:#FCE6EB;--mute:#D9A5B8;--accent:#F59BB8;--gold:#FF9FB2;--line:#5E2A46;--field:#351225;--on:#2B0A1B;--hero:#4A0F2E;}
+*,*:before,*:after{box-sizing:inherit;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin-bottom:1.2rem}
+h3{font-size:1.4rem}
+p{margin:0 0 1.2rem;max-width:62ch}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:clamp(4rem,10vh,7rem) 6vw}
+.dark{background:var(--hero);color:var(--heroink)}
+.dark p{color:var(--heromute)}
+.dark a{color:var(--herogold)}
+.dark :focus-visible{outline-color:var(--herogold)}
+.field{background:var(--field)}
+q,blockquote{quotes:none;font-family:Lora,Georgia,serif;font-style:italic}
+
+.hero{position:relative;overflow:hidden}
+.hero svg{overflow:visible;position:absolute;right:-7vw;top:50%;transform:translateY(-50%);width:min(66vw,700px);height:auto}
+.hero .wrap{position:relative;min-height:min(80vh,720px);display:flex;flex-direction:column;justify-content:center}
+.hero .org{margin-bottom:2rem}
+.hero .org a{text-decoration:none;display:inline-block;padding:.5rem 0}
+.hero .org a:hover{text-decoration:underline}
+.hero h1{font-size:clamp(2.9rem,9vw,6rem);font-weight:500;font-style:italic;letter-spacing:-.02em;max-width:7ch}
+.hero .sub{font-size:1.25rem;max-width:26ch;margin:1.8rem 0 0}
+
+.shift{display:grid;gap:0;margin-top:2.5rem}
+.shift>div{display:grid;grid-template-columns:1fr 1.15fr 1.15fr;gap:1.5rem;padding:1.3rem 0;border-top:1px solid var(--line)}
+.shift p{margin:0}
+.shift .top{border:0;padding-bottom:.6rem;font-weight:500}
+.shift .do{color:var(--mute)}
+.shift .be{font-family:Lora,Georgia,serif;font-size:1.15rem;line-height:1.45}
+.shift span{display:none}
+
+.act{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,6vw,5rem)}
+.act h2{margin-bottom:.4rem}
+.act blockquote{margin:1.5rem 0 0;font-size:1.3rem;line-height:1.5}
+.sub2{color:var(--mute);margin:0}
+.trail{align-self:start;position:sticky;top:max(2rem,calc(50vh - 260px))}
+.trail svg{display:block;width:100%;max-width:min(400px,55vh);height:auto}
+.trail p{margin:0}
+.trail .at{font-family:Lora,Georgia,serif;font-size:1.8rem;line-height:1.2;margin-top:1rem}
+.trail .pc{color:var(--mute)}
+.trail path{stroke:var(--line)}
+.trail .bead{stroke:var(--mute);transition:fill .3s,stroke .3s}
+.trail .bead.on{fill:var(--gold);stroke:var(--gold)}
+.week{padding-top:clamp(3.5rem,11vh,6rem)}
+.week h3{font-size:clamp(1.6rem,3.4vw,2.1rem);margin-bottom:1rem}
+.week .no{margin:0 0 .3rem;color:var(--accent);font-weight:500}
+.week .tale{font-family:Lora,Georgia,serif;font-size:1.25rem;line-height:1.6;max-width:50ch}
+.week b{font-weight:500}
+.week .try{color:var(--mute);margin:0}
+.day{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,6vw,5rem);margin-top:2rem}
+.part{margin-bottom:1.8rem}
+label{display:block;font-family:Lora,Georgia,serif;font-size:1.25rem;margin-bottom:.4rem}
+input{width:100%;min-height:48px;padding:.6rem .9rem;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mute);border-radius:14px}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:999px;padding:.4rem 1.1rem;border:1px solid var(--mute);background:transparent;color:inherit}
+.chips button{font-size:.95rem}
+.main{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:500;padding:.6rem 1.6rem}
+.page{align-self:start;position:sticky;top:2rem;background:var(--bg);padding:clamp(1.5rem,4vw,2.5rem);border-radius:28px}
+.page p{font-family:Lora,Georgia,serif;font-size:1.2rem;line-height:1.65;overflow-wrap:anywhere}
+#said{margin:.8rem 0 0;min-height:1.6rem;font:inherit;font-size:.95rem}
+
+.goal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center;margin-top:2.5rem}
+.goal svg{width:100%;height:auto;display:block}
+.big{font-family:Lora,Georgia,serif;font-size:clamp(2rem,5vw,3rem);line-height:1.1;color:var(--heroink)!important;margin:0 0 .4rem}
+.count{padding-bottom:1.6rem;margin-bottom:1.6rem;border-bottom:1px solid var(--heroline)}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}
+.dark button{border-color:var(--ring)}
+.dark .main{background:var(--herogold);border-color:var(--herogold);color:#4A0F2E}
+button:disabled{opacity:.45;cursor:default}
+.ways{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem;margin-top:1.5rem}
+.ways button[aria-pressed=true]{background:var(--herogold);border-color:var(--herogold);color:#4A0F2E}
+#means{font-family:Lora,Georgia,serif;font-size:1.3rem;line-height:1.5;margin:1.5rem 0 0;min-height:4.5em;color:var(--heroink)}
+.asks{margin:0;padding-left:1.3rem;max-width:62ch}
+.asks li{padding:.35rem 0}
+.asks li::marker{color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem)}
+.bead{fill:none;stroke:var(--ring);stroke-width:1.1}
+.bead.on{fill:var(--herogold);stroke:var(--herogold)}
+.bead.lit{stroke:var(--heroink);stroke-width:2.6}
+.hero .bead{fill:var(--herogold);stroke:none}
+
+.goalband{border-top:1px solid var(--heroline)}
+.contract blockquote{margin:0 auto;text-align:center;max-width:24ch;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.3}
+@media (prefers-reduced-motion:reduce){.trail .bead{transition:none}}
+.end{text-align:center}
+.end blockquote{margin:0 auto 2rem;max-width:18ch;font-size:clamp(2rem,6vw,3.6rem);line-height:1.15}
+.end p{margin-inline:auto}
+.end .wrap{padding-bottom:calc(clamp(4rem,10vh,7rem) + env(safe-area-inset-bottom,0px))}
+@media (max-width:820px){.act,.day,.goal,.two{grid-template-columns:minmax(0,1fr)}.act{gap:2rem}.trail{top:0;z-index:1;display:flex;align-items:center;gap:1rem;margin:0 -6vw;padding:.6rem 6vw;background:inherit;border-bottom:1px solid var(--line)}.trail svg{width:64px;flex:none}.trail .at{margin:0;font-size:1.25rem}.trail .pc{font-size:.95rem}section{background:var(--bg)}.field,.field .act{background:var(--field)}.act{background:var(--bg)}.page{position:static}.ways{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+.hero svg{position:static;transform:none;display:block;width:112vw;margin:-3rem 0 -34vw 14vw}.hero .wrap{min-height:0;padding-top:2.5rem;padding-bottom:5rem}.end p a{font-size:.9rem}
+.shift .top{display:none}.shift>div{grid-template-columns:minmax(0,1fr);gap:.7rem}.shift span{display:block;font:500 .9rem/1.5 "Work Sans",system-ui,sans-serif;color:var(--accent)}.shift>div>p:first-child{font-weight:500}}
+</style>
+</head>
+<body>
+<header class="hero dark">
+  <div class="wrap">
+    <p class="org"><a href="https://societyofselfactualization.org/">The Society of Self Actualization</a></p>
+    <h1>The Art of Being Alive</h1>
+    <p class="sub">Self-love, self-care and the freedom to thrive.</p>
+    <p class="sub">One woman's twelve-week journey.</p>
+  </div>
+  <svg id="art" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+</header>
+<main>
+<section class="dark goalband"><div class="wrap">
+  <h2>The goal: ten turns of the spiral</h2>
+  <p>This is where she is headed. Her declaration calls the goal juicy, meaning exciting enough to pull her forward. It is 80 yoga and fitness classes and 10 weekly check-ins by Friday, February 19, 2027.</p>
+  <p>Each bead is one class, and each full turn is eight classes. Growth comes back round to the same places, a little further out each time.</p>
+  <div class="goal">
+    <svg id="spiral" viewBox="-200 -200 400 400" role="img" aria-label="Spiral of 80 beads, one for each class"></svg>
+    <div>
+      <div class="count"><p class="big" id="cn"></p><p id="pace"></p><div class="row"><button class="main" id="c1" type="button">Add a class</button><button id="c0" type="button">Remove one</button></div></div>
+      <div><p class="big" id="wn"></p><p>One honest look back each week.</p><div class="row"><button class="main" id="w1" type="button">Add a check-in</button><button id="w0" type="button">Remove one</button></div></div>
+      <p style="margin:1.6rem 0 0;font-size:.95rem">Your count is kept in this browser only.</p>
+    </div>
+  </div>
+  <h3 style="margin-top:4rem;font-size:1.8rem">Eight ways of being</h3>
+  <p style="margin:.8rem 0 0">The declaration reaches its goal “by being” eight things. There are eight beads in each turn, so each quality has its own line running out through the spiral. Choose one to see it above and read what it means.</p>
+  <div class="ways" id="ways"></div>
+  <p id="means" aria-live="polite"></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>My value is who I am being, not what I am doing.</h2>
+  <p>Her journey begins with this sentence. Most of us learn it the other way round: do enough, and one day you will be enough. The Art of Being Alive starts from enough. You still act, often with more energy, but the action expresses your worth instead of trying to earn it.</p>
+  <p>The same moment can be lived from either place. Over twelve weeks, she practices moving from the first to the second. What follows is the path her declaration lays out, told week by week.</p>
+  <div class="shift" id="shift"></div>
+</div></section>
+
+<section class="field"><div class="wrap act">
+  <aside class="trail" data-from="1" aria-hidden="true"><svg viewBox="-200 -200 400 400"></svg><div><p class="at">Week 1 of 12</p><p class="pc"></p></div></aside>
+  <div>
+    <h2>Vision</h2>
+    <p class="sub2">Weeks 1 to 5: she remembers her worth</p>
+    <blockquote>My vision is a world where people prioritize self-love and self-care, embody an elevated self-concept and recognize their inherent worth. I believe ultimate freedom comes from knowing our value, trusting ourselves and creating a life we genuinely love living.</blockquote>
+    <article class="week" data-w="1">
+      <p class="no">Week 1</p>
+      <h3>She starts before she feels ready</h3>
+      <p class="tale">She unrolls her mat with the list still unfinished. For once she doesn't wait until she has earned the hour. She simply takes it.</p>
+      <p><b>Inherent worth.</b> Value you were born with. Achievement doesn't add to it, and failure doesn't take it away.</p>
+      <p class="try">In practice: rest on a day when you have finished nothing, without calling it laziness.</p>
+    </article>
+    <article class="week" data-w="2">
+      <p class="no">Week 2</p>
+      <h3>The old voice turns up</h3>
+      <p class="tale">The excitement thins out, and a familiar voice says she'll quit like last time. She doesn't argue with it. She answers the way she'd answer a friend, and goes to class.</p>
+      <p><b>Self-love.</b> Staying on your own side. It is a decision about how you treat yourself, so it holds on the days when the feeling is missing.</p>
+      <p class="try">In practice: after a mistake, speak to yourself the way you would speak to a close friend.</p>
+    </article>
+    <article class="week" data-w="3">
+      <p class="no">Week 3</p>
+      <h3>Her calendar changes shape</h3>
+      <p class="tale">Her classes go in first, and everything else moves around them. A few people notice. Nothing falls apart.</p>
+      <p><b>Self-care.</b> Self-love made visible. It is what the decision looks like in your calendar, your kitchen and your bedtime.</p>
+      <p class="try">In practice: book the class first, then fit the errands around it.</p>
+    </article>
+    <article class="week" data-w="4">
+      <p class="no">Week 4</p>
+      <h3>She catches a new sentence</h3>
+      <p class="tale">Someone asks how it's going. She hears herself say “I practice” instead of “I'm trying to”. It's a small change of words, and she stands differently after saying it.</p>
+      <p><b>Elevated self-concept.</b> Your self-concept is the picture you hold of who you are. We tend to live up or down to it, so raising the picture changes what feels natural to choose.</p>
+      <p class="try">In practice: replace “I'm trying to be someone who keeps promises” with “I keep promises to myself”, then keep a small one today.</p>
+    </article>
+    <article class="week" data-w="5">
+      <p class="no">Week 5</p>
+      <h3>She stops asking permission</h3>
+      <p class="tale">There's a decision she would usually run past three people. This time she sits with it, listens, and makes it herself.</p>
+      <p><b>Freedom.</b> Here, freedom means knowing your value, trusting your own judgment, and building a life you don't need to escape from.</p>
+      <p class="try">In practice: make one decision this week without asking for anyone's approval.</p>
+    </article>
+  </div>
+</div></section>
+
+<section><div class="wrap act">
+  <aside class="trail" data-from="6" aria-hidden="true"><svg viewBox="-200 -200 400 400"></svg><div><p class="at">Week 6 of 12</p><p class="pc"></p></div></aside>
+  <div>
+    <h2>Purpose</h2>
+    <p class="sub2">Weeks 6 to 9: she becomes the woman she envisions</p>
+    <blockquote>I am mastering the Art of Being by embodying unconditional self-love and creating my own version of the perfect day. Rooted in Natural Hygiene and self-realization, I consciously occupy the state of the woman I envision, honoring my needs and thriving in my feminine energy.</blockquote>
+    <article class="week" data-w="6">
+      <p class="no">Week 6</p>
+      <h3>She returns to simple things</h3>
+      <p class="tale">Halfway. She's tired, and the answer isn't to push harder. It's fruit in the morning, sun on her face, and lights out early.</p>
+      <p><b>Natural Hygiene.</b> A natural-living tradition that grew up in the 1800s. It holds that the body does best when given simple conditions: whole plant foods, clean water, fresh air, sunlight, movement and deep rest.</p>
+      <p class="try">In practice: eat something fresh, get outside early, and go to bed when you're tired. It is a way of living, not a replacement for medical care.</p>
+    </article>
+    <article class="week" data-w="7">
+      <p class="no">Week 7</p>
+      <h3>It gets quiet</h3>
+      <p class="tale">At the end of class she stays on the mat after the others have gone. There is no role to play and nobody to impress. She likes who is there.</p>
+      <p><b>Self-realization.</b> Coming to know who you are beneath roles, habits and other people's expectations, and then living from that knowledge.</p>
+      <p class="try">In practice: sit quietly for ten minutes and notice what remains when there is nobody to be for anyone else.</p>
+    </article>
+    <article class="week" data-w="8">
+      <p class="no">Week 8</p>
+      <h3>She lives as her now</h3>
+      <p class="tale">She has been picturing a woman who is grounded, warm and unhurried. This week she stops waiting to meet her, and starts choosing what that woman would choose.</p>
+      <p><b>Occupying the state.</b> Living now as the person you envision, before the outer results arrive. You ask what she would choose, and you choose it.</p>
+      <p class="try">In practice: at each crossroads in the day, pause and ask, “What does the woman I envision do here?”</p>
+    </article>
+    <article class="week" data-w="9">
+      <p class="no">Week 9</p>
+      <h3>She lets herself be helped</h3>
+      <p class="tale">Someone offers a hand and she feels the old reflex to say she's fine. She says “thank you” instead. Receiving turns out to be a strength of its own.</p>
+      <p><b>Feminine energy.</b> In this declaration it means the receptive side of strength: presence, softness, intuition, creativity and the ability to receive. It balances the drive to push and prove.</p>
+      <p class="try">In practice: when someone offers help, say “thank you” and let them.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="field"><div class="wrap">
+  <h2>Compose your own perfect day</h2>
+  <p>Nine weeks in, she has the pieces of a day she loves. It isn't a flawless day, and it isn't anybody else's routine. It is an ordinary day arranged around what you value. Now try yours: pick a suggestion or write your own, and read your day back.</p>
+  <div class="day"><div id="parts"></div>
+  <div class="page"><h3>My perfect day</h3><p id="story" style="margin-top:1rem"></p><button class="main" id="copy" type="button">Copy my day</button><p id="said" role="status"></p></div></div>
+</div></section>
+
+<section><div class="wrap act">
+  <aside class="trail" data-from="10" aria-hidden="true"><svg viewBox="-200 -200 400 400"></svg><div><p class="at">Week 10 of 12</p><p class="pc"></p></div></aside>
+  <div>
+    <h2>Service</h2>
+    <p class="sub2">Weeks 10 to 12: she gives from what she has</p>
+    <blockquote>I inspire others to recognize their own worth, prioritize themselves and create lives they love. I lead by example, walk my talk and give from overflow. I share my journey and invite interested people to explore Atlas as one way to support their own vision.</blockquote>
+    <article class="week" data-w="10">
+      <p class="no">Week 10</p>
+      <h3>There is more than enough</h3>
+      <p class="tale">She has energy left at the end of the day. When she gives now, it costs her nothing, and she can tell the difference.</p>
+      <p><b>Giving from overflow.</b> Filling your own cup first, then giving what spills over. What you give this way carries no resentment and expects no repayment.</p>
+      <p class="try">In practice: before you say yes, check whether you're offering energy you have or energy you'll have to borrow.</p>
+    </article>
+    <article class="week" data-w="11">
+      <p class="no">Week 11</p>
+      <h3>People begin to ask</h3>
+      <p class="tale">She hasn't been giving advice, but people ask what has changed. She tells them the truth, hard weeks included, because her life and her message now match.</p>
+      <p><b>Integrity.</b> Your private life and your public message match. You lead by example, letting people see the practice instead of telling them to take it up.</p>
+      <p class="try">In practice: don't recommend anything you've stopped doing yourself.</p>
+    </article>
+    <article class="week" data-w="12">
+      <p class="no">Week 12</p>
+      <h3>She holds the door open</h3>
+      <p class="tale">The last bead goes on. She shares her story, asks others what they long for, and leaves them free to choose. Then she turns toward Mexico, at home in her body.</p>
+      <p><b>An honest invitation.</b> A conversation about what the other person wants, in which you share your experience and honor their freedom to choose. A “no” is as welcome as a “yes”.</p>
+      <p class="try">In practice: ask about their vision first, and mean the question.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="field"><div class="wrap two">
+  <div><h2>How far she has come</h2>
+  <p><q>I am my number-one priority. I honor my needs, receive support, protect my time and act from inherent worth. I return to Mexico grounded in my body, living in integrity with what I teach.</q></p>
+  <p>February 19 closes the twelve weeks. Eighty classes was the test of stamina. The real stretch was putting herself first without guilt, and letting other people support her.</p></div>
+  <div><h2>What the check-ins ask</h2>
+  <p>A transformation is easy to miss while you're inside it, so she writes it down. These five questions make it visible, for her or for you.</p>
+  <ul class="asks"><li>How does my body feel compared with last week?</li><li>When did I put myself first, and what happened?</li><li>Where did I act to prove something?</li><li>What support did I receive, or turn away?</li><li>Which part of my perfect day did I actually live?</li></ul></div>
+</div></section>
+
+<section class="contract"><div class="wrap">
+  <blockquote>I am a creative, courageous, resilient leader.</blockquote>
+</div></section>
+</main>
+
+<footer class="dark end"><div class="wrap">
+  <blockquote>My lifestyle is my message to the world.</blockquote>
+  <p>What is yours saying? Write to us at <a href="mailto:societyofselfactualization@zohomail.com" style="overflow-wrap:anywhere">societyofselfactualization@zohomail.com</a>.</p>
+  <p style="margin-bottom:0"><a href="https://societyofselfactualization.org/">Visit The Society of Self Actualization</a></p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const KEY="art-of-being";
+let s={classes:0,weeks:0,way:0,day:{}};
+try{s=Object.assign(s,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
+
+// Same moment, two starting points
+const moments=[
+["You're invited out, and you're tired","I should go, or they'll think I don't care.","I love you, and tonight I'm resting."],
+["You miss a class","I've ruined it. I never stick to anything.","I missed one. I'm going tomorrow."],
+["Someone praises you","Oh, it was nothing, really.","Thank you. I'm proud of it too."],
+["You ask for help","I'm sorry to be a burden.","I'd love your support with this."]];
+$("shift").innerHTML='<div class="top"><p>The moment</p><p>Doing, to earn worth</p><p>Being, from worth</p></div>'+moments.map(m=>`<div><p>${m[0]}</p><p class="do"><span>Doing, to earn worth</span>${m[1]}</p><p class="be"><span>Being, from worth</span>${m[2]}</p></div>`).join("");
+
+// Perfect day
+const parts=[
+["morning","Morning","In the morning, I",["wake without my phone","step into the sunlight","eat fresh fruit slowly"]],
+["midday","Midday","At midday, I",["take a yoga class","do my most creative work","walk outside"]],
+["evening","Evening","In the evening, I",["cook something I love","call someone who fills me up","dance in the kitchen"]],
+["night","Night","At night, I",["write down one thing I'm proud of","take a long bath","go to bed when I'm tired"]]];
+$("parts").innerHTML=parts.map(p=>`<div class="part"><label for="d-${p[0]}">${p[1]}</label><input id="d-${p[0]}" data-k="${p[0]}" maxlength="120" autocomplete="off"><div class="chips">${p[3].map(c=>`<button type="button" data-for="${p[0]}">${c}</button>`).join("")}</div></div>`).join("");
+const story=()=>parts.map(p=>p[2]+" "+((s.day[p[0]]||"").trim().replace(/[.\s]+$/,"")||"…")+".").join(" ").replace(/…\./g,"…");
+const tell=()=>{$("story").textContent=story()};
+parts.forEach(p=>{if(s.day[p[0]]===undefined)s.day[p[0]]=p[3][0];$("d-"+p[0]).value=s.day[p[0]]});
+$("parts").addEventListener("input",e=>{s.day[e.target.dataset.k]=e.target.value;tell();save()});
+$("parts").addEventListener("click",e=>{const k=e.target.dataset.for;if(!k)return;s.day[k]=$("d-"+k).value=e.target.textContent;tell();save()});
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("My perfect day. "+story());$("said").textContent="Copied."}catch(e){$("said").textContent="Copying is blocked here. Select the text and copy it instead."}});
+tell();
+
+// Spiral: 80 beads, 8 to a turn, 10 turns
+const beads=[...Array(80)].map((_,i)=>{const a=(i*45-90)*Math.PI/180,r=34+i*1.95;return[(Math.cos(a)*r).toFixed(1),(Math.sin(a)*r).toFixed(1)]});
+let line="";for(let i=0;i<=79;i+=.125){const a=(i*45-90)*Math.PI/180,r=34+i*1.95;line+=(i?"L":"M")+(Math.cos(a)*r).toFixed(1)+" "+(Math.sin(a)*r).toFixed(1)}
+const petal=(len,wide,turn,fill)=>[...Array(8)].map((_,i)=>`<path d="M0 0C${-wide} ${-len*.35} ${-wide} ${-len*.85} 0 ${-len}C${wide} ${-len*.85} ${wide} ${-len*.35} 0 0Z" transform="rotate(${i*45+turn})" fill="${fill}"/>`).join("");
+$("art").innerHTML=petal(199,78,22.5,"#8A2455")+petal(192,62,0,"#B23A6C")+petal(120,42,22.5,"#D05F86")+petal(72,26,0,"#EE93A8")+`<path d="${line}" fill="none" stroke="#FFB9B0" stroke-width=".8" opacity=".6"/>`+beads.map((b,i)=>`<circle class="bead" cx="${b[0]}" cy="${b[1]}" r="${(1.6+i*.045).toFixed(2)}"/>`).join("");
+$("spiral").innerHTML=`<path d="${line}" fill="none" stroke="#96426A"/>`+beads.map(b=>`<circle class="bead" cx="${b[0]}" cy="${b[1]}" r="5"/>`).join("");
+const dots=[...$("spiral").querySelectorAll("circle")];
+
+// The story: the spiral fills at an even pace as you scroll through the weeks
+const trails=[...document.querySelectorAll(".trail")],weeks=[...document.querySelectorAll(".week")];
+trails.forEach(a=>{a.querySelector("svg").innerHTML=`<path d="${line}" fill="none"/>`+beads.map(b=>`<circle class="bead" cx="${b[0]}" cy="${b[1]}" r="5"/>`).join("");a.dots=[...a.querySelectorAll("circle")]});
+function walk(){
+  const eye=innerHeight*.6;let now=0;
+  weeks.forEach((el,i)=>{const b=el.getBoundingClientRect();if(b.top<eye)now=i+Math.min(1,(eye-b.top)/b.height)});
+  trails.forEach(a=>{
+    const from=a.dataset.from-1,v=Math.max(now,from),n=Math.round(v*80/12);
+    if(a.n===n&&a.v===Math.ceil(v))return;a.n=n;a.v=Math.ceil(v);
+    a.dots.forEach((d,i)=>d.classList.toggle("on",i<n));
+    a.querySelector(".at").textContent=`Week ${Math.min(12,Math.max(from+1,Math.ceil(v)))} of 12`;
+    a.querySelector(".pc").textContent=n>=80?"All 80 classes":n?`${n} of 80 classes, at an even pace`:"The first class";
+  });
+}
+let due=0;const soon=()=>{if(!due)due=requestAnimationFrame(()=>{due=0;walk()})};
+addEventListener("scroll",soon,{passive:true});addEventListener("resize",soon);walk();
+
+const ways=[
+["Creative","Treating your life as something you make. When the usual way doesn't fit, you invent another."],
+["Courageous","Feeling the fear and telling the truth anyway. Often it is one sentence you've been avoiding."],
+["Resilient","Coming back. It isn't never falling, it's how kindly and how soon you return."],
+["Self-loving","Staying on your own side, most of all when you've disappointed yourself."],
+["Present","Being where your body is. One breath and one conversation at a time."],
+["Receptive","Letting good things in: help, praise, rest and love, without rushing to repay them."],
+["Feminine","Leading with softness and intuition, and trusting that gentle is not the same as weak."],
+["Self-trusting","Believing your own signals, and keeping your word to yourself so there is something to believe."]];
+$("ways").innerHTML=ways.map((w,i)=>`<button type="button" data-i="${i}">${w[0]}</button>`).join("");
+$("ways").addEventListener("click",e=>{const i=e.target.dataset.i;if(i===undefined)return;s.way=+i;save();draw()});
+
+function draw(){
+  const c=s.classes,w=s.weeks,left=80-c;
+  dots.forEach((d,i)=>{d.classList.toggle("on",i<c);d.classList.toggle("lit",i%8===s.way)});
+  $("spiral").setAttribute("aria-label",`Spiral of 80 beads. ${c} filled.`);
+  $("cn").textContent=`${c} of 80 classes`;$("wn").textContent=`${w} of 10 check-ins`;
+  const n=new Date(),days=Math.round((Date.UTC(2027,1,19)-Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+  const dl=days===1?"1 day":days+" days";
+  $("pace").textContent=!left?"All 80 complete. The spiral is full.":days>7?`${dl} left. That's about ${Math.ceil(left/(days/7))} classes a week from here.`:days>0?`${dl} left, and ${left} to go.`:days===0?`Today is the day. ${left} to go.`:"The date has passed. The practice carries on.";
+  $("c1").disabled=c>=80;$("c0").disabled=c<=0;$("w1").disabled=w>=10;$("w0").disabled=w<=0;
+  [...$("ways").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===s.way));
+  $("means").textContent=ways[s.way][1];
+}
+const step=(id,k,d,max)=>$(id).addEventListener("click",()=>{s[k]=Math.min(max,Math.max(0,s[k]+d));save();draw()});
+step("c1","classes",1,80);step("c0","classes",-1,80);step("w1","weeks",1,10);step("w0","weeks",-1,10);
+draw();
+}
+</script>
+</body>
+</html>
