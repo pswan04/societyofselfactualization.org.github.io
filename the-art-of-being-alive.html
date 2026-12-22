@@ -99,11 +99,19 @@ button:disabled{opacity:.45;cursor:default}
 .goalband{border-top:1px solid var(--heroline)}
 .contract blockquote{margin:0 auto;text-align:center;max-width:24ch;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.3}
 @media (prefers-reduced-motion:reduce){.trail .bead{transition:none}}
+.first{margin-top:2.5rem}
+.first h3,.why{font-size:1.8rem;margin-bottom:1rem}
+.first p:last-child{margin:0}
+.why{margin-top:3.5rem}
+.reasons{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(2rem,6vw,5rem)}
+.reasons li{padding:1.3rem 0;border-top:1px solid var(--heroline);color:var(--heromute)}
+.reasons b{display:block;font:400 1.3rem/1.35 Lora,Georgia,serif;color:var(--heroink);margin-bottom:.4rem}
+.next{margin:2rem 0 0;font-family:Lora,Georgia,serif;font-style:italic;font-size:1.25rem}
 .end{text-align:center}
 .end blockquote{margin:0 auto 2rem;max-width:18ch;font-size:clamp(2rem,6vw,3.6rem);line-height:1.15}
 .end p{margin-inline:auto}
 .end .wrap{padding-bottom:calc(clamp(4rem,10vh,7rem) + env(safe-area-inset-bottom,0px))}
-@media (max-width:820px){.act,.day,.goal,.two{grid-template-columns:minmax(0,1fr)}.act{gap:2rem}.trail{top:0;z-index:1;display:flex;align-items:center;gap:1rem;margin:0 -6vw;padding:.6rem 6vw;background:inherit;border-bottom:1px solid var(--line)}.trail svg{width:64px;flex:none}.trail .at{margin:0;font-size:1.25rem}.trail .pc{font-size:.95rem}section{background:var(--bg)}.field,.field .act{background:var(--field)}.act{background:var(--bg)}.page{position:static}.ways{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.act,.day,.goal,.two,.reasons{grid-template-columns:minmax(0,1fr)}.act{gap:2rem}.trail{top:0;z-index:1;display:flex;align-items:center;gap:1rem;margin:0 -6vw;padding:.6rem 6vw;background:inherit;border-bottom:1px solid var(--line)}.trail svg{width:64px;flex:none}.trail .at{margin:0;font-size:1.25rem}.trail .pc{font-size:.95rem}section:not(.dark){background:var(--bg)}section.field:not(.dark),.field .act{background:var(--field)}.act{background:var(--bg)}.page{position:static}.ways{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){
 .hero svg{position:static;transform:none;display:block;width:112vw;margin:-3rem 0 -34vw 14vw}.hero .wrap{min-height:0;padding-top:2.5rem;padding-bottom:5rem}.end p a{font-size:.9rem}
 .shift .top{display:none}.shift>div{grid-template-columns:minmax(0,1fr);gap:.7rem}.shift span{display:block;font:500 .9rem/1.5 "Work Sans",system-ui,sans-serif;color:var(--accent)}.shift>div>p:first-child{font-weight:500}}
@@ -140,8 +148,28 @@ button:disabled{opacity:.45;cursor:default}
 <section><div class="wrap">
   <h2>My value is who I am being, not what I am doing.</h2>
   <p>Her journey begins with this sentence. Most of us learn it the other way round: do enough, and one day you will be enough. The Art of Being Alive starts from enough. You still act, often with more energy, but the action expresses your worth instead of trying to earn it.</p>
-  <p>The same moment can be lived from either place. Over twelve weeks, she practices moving from the first to the second. What follows is the path her declaration lays out, told week by week.</p>
+  <p>The same moment can be lived from either place. Over twelve weeks, she practices moving from the first to the second.</p>
   <div class="shift" id="shift"></div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <h2>Self-love and <span style="white-space:nowrap">self-care</span> come first</h2>
+  <div class="two first">
+    <div><h3>What is self-love?</h3>
+    <p>Self-love is staying on your own side. It means treating yourself as someone who matters, on good days and bad ones, without having to earn it first.</p>
+    <p>It is a decision more than a feeling. You can make it on a day when you don't like yourself very much, and that may be the day it counts most.</p></div>
+    <div><h3>What is self-care?</h3>
+    <p>Self-care is self-love in action. It is how you feed, rest, move and protect yourself, and it shows in your calendar, your kitchen and your bedtime.</p>
+    <p>It isn't a treat for when the work is done. It is the everyday upkeep of the person who does the work.</p></div>
+  </div>
+  <h3 class="why">Why make them a priority?</h3>
+  <ul class="reasons">
+    <li><b>You bring yourself to everything.</b> Your work, your family and your friendships all meet the person you've looked after, or the one you haven't.</li>
+    <li><b>What comes last often doesn't happen.</b> There is always one more thing to do for someone else. Making yourself a priority means your needs get a place in the day, not whatever is left of it.</li>
+    <li><b>Each one needs the other.</b> Self-care without self-love turns into another chore to get right. Self-love without self-care stays a nice thought.</li>
+    <li><b>It gives you more to share.</b> Looking after yourself isn't taking from other people. It is how you come to give freely, without running empty or keeping score.</li>
+  </ul>
+  <p class="next">That is why her journey starts here. What follows is the path her declaration lays out, told week by week.</p>
 </div></section>
 
 <section class="field"><div class="wrap act">
@@ -161,14 +189,14 @@ button:disabled{opacity:.45;cursor:default}
       <p class="no">Week 2</p>
       <h3>The old voice turns up</h3>
       <p class="tale">The excitement thins out, and a familiar voice says she'll quit like last time. She doesn't argue with it. She answers the way she'd answer a friend, and goes to class.</p>
-      <p><b>Self-love.</b> Staying on your own side. It is a decision about how you treat yourself, so it holds on the days when the feeling is missing.</p>
+      <p><b>Self-love.</b> This is the week it stops being a feeling and becomes a decision. She stays on her own side even when the enthusiasm has gone.</p>
       <p class="try">In practice: after a mistake, speak to yourself the way you would speak to a close friend.</p>
     </article>
     <article class="week" data-w="3">
       <p class="no">Week 3</p>
       <h3>Her calendar changes shape</h3>
       <p class="tale">Her classes go in first, and everything else moves around them. A few people notice. Nothing falls apart.</p>
-      <p><b>Self-care.</b> Self-love made visible. It is what the decision looks like in your calendar, your kitchen and your bedtime.</p>
+      <p><b>Self-care.</b> An intention becomes care when it gets a time and a place. An hour in the calendar is a promise you can see.</p>
       <p class="try">In practice: book the class first, then fit the errands around it.</p>
     </article>
     <article class="week" data-w="4">
