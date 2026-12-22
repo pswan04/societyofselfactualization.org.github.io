@@ -129,11 +129,16 @@ button:disabled{opacity:.45;cursor:default}
 .dark .follow{display:inline-block;padding:.75rem 1.6rem;border-radius:999px;background:var(--herogold);color:#4A0F2E;font-weight:500;font-size:1rem;line-height:1.4;text-decoration:none}
 .dark .follow:hover{background:var(--heroink)}
 .sign{margin:1.2rem auto 0;text-align:center;color:var(--accent);font-weight:500}
+.how{list-style:none;counter-reset:s;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2.2rem clamp(2rem,6vw,5rem)}
+.how li{counter-increment:s;position:relative;padding-left:3.6rem}
+.how li:before{content:counter(s);position:absolute;left:0;top:0;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--accent);color:var(--on);font:500 1.2rem/2.5rem Lora,Georgia,serif;text-align:center}
+.how b{display:block;font:400 1.35rem/1.35 Lora,Georgia,serif;margin-bottom:.3rem;padding-top:.3rem}
+.fill{font-size:1.8rem;margin:4rem 0 .8rem}
 .end{text-align:center}
 .end blockquote{margin:0 auto 2rem;max-width:18ch;font-size:clamp(2rem,6vw,3.6rem);line-height:1.15}
 .end p{margin-inline:auto}
 .end .wrap{padding-bottom:calc(clamp(4rem,10vh,7rem) + env(safe-area-inset-bottom,0px))}
-@media (max-width:820px){.act,.day,.goal,.two,.reasons{grid-template-columns:minmax(0,1fr)}.act{gap:2rem}.trail{top:0;z-index:1;display:flex;align-items:center;gap:1rem;margin:0 -6vw;padding:.6rem 6vw;background:inherit;border-bottom:1px solid var(--line)}.trail svg{width:64px;flex:none}.trail .at{margin:0;font-size:1.25rem}.trail .pc{font-size:.95rem}section:not(.dark){background:var(--bg)}section.field:not(.dark),.field .act{background:var(--field)}.act{background:var(--bg)}.page{position:static}.ways{grid-template-columns:1fr 1fr}}
+@media (max-width:820px){.act,.day,.goal,.two,.reasons,.how{grid-template-columns:minmax(0,1fr)}.act{gap:2rem}.trail{top:0;z-index:1;display:flex;align-items:center;gap:1rem;margin:0 -6vw;padding:.6rem 6vw;background:inherit;border-bottom:1px solid var(--line)}.trail svg{width:64px;flex:none}.trail .at{margin:0;font-size:1.25rem}.trail .pc{font-size:.95rem}section:not(.dark){background:var(--bg)}section.field:not(.dark),.field .act{background:var(--field)}.act{background:var(--bg)}.page{position:static}.ways{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){
 .hero svg{position:static;transform:none;display:block;width:112vw;margin:-3rem 0 -34vw 14vw}.hero .wrap{min-height:0;padding-top:2.5rem;padding-bottom:5rem}.end p a{font-size:.9rem}
 .shift .top{display:none}.shift>div{grid-template-columns:minmax(0,1fr);gap:.7rem}.shift span{display:block;font:500 .9rem/1.5 "Work Sans",system-ui,sans-serif;color:var(--accent)}.shift>div>p:first-child{font-weight:500}}
@@ -278,7 +283,17 @@ button:disabled{opacity:.45;cursor:default}
 
 <section class="field"><div class="wrap">
   <h2>Compose your own perfect day</h2>
-  <p>Nine weeks in, she has the pieces of a day she loves. It isn't a flawless day, and it isn't anybody else's routine. It is an ordinary day arranged around what you value. Now try yours: pick a suggestion or write your own, and read your day back.</p>
+  <p>Nine weeks in, she has the pieces of a day she loves. It isn't a flawless day, and it isn't anybody else's routine. It is an ordinary day arranged around what you value. Here is how to create yours.</p>
+  <ol class="how">
+    <li><b>Remember a good day.</b> Think of a recent day that felt right. Write down what you were doing, where you were and who was with you.</li>
+    <li><b>Choose how you want to be.</b> Pick one of the eight ways of being, such as present or receptive. Let it guide the rest of your choices.</li>
+    <li><b>Put self-care in first.</b> Choose one thing that looks after you, like a class, a walk or a real rest, and give it a time.</li>
+    <li><b>Fill in the four parts below.</b> Pick one thing each for morning, midday, evening and night. Keep them small enough for an ordinary Tuesday.</li>
+    <li><b>Protect it.</b> Name what usually gets in the way. Decide now what you'll say no to, and who you can ask for help.</li>
+    <li><b>Live it, then adjust.</b> Try your day this week. That night, keep what gave you energy and change one thing that didn't.</li>
+  </ol>
+  <h3 class="fill">Write your day</h3>
+  <p>Pick a suggestion or type your own. Your day appears as you go, ready to copy.</p>
   <div class="day"><div id="parts"></div>
   <div class="page"><h3>My perfect day</h3><p id="story" style="margin-top:1rem"></p><button class="main" id="copy" type="button">Copy my day</button><p id="said" role="status"></p></div></div>
 </div></section>
