@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Art of Being Alive</title>
-<meta name="claude:search" content="A page that explains a personal declaration called The Art of Being Alive: self-love, self-care and the freedom to thrive. Told as one woman's twelve-week journey: a spiral of beads fills as visitors scroll from week 1 to week 12. They read plain definitions of each idea, compose their own perfect day, and count 80 classes and 10 check-ins. Blush, rose and deep berry with a blossom of eight petals, set in Lora. Also a personal manifesto, vision statement or goal tracker.">
+<meta name="claude:search" content="A page that explains a personal declaration called The Art of Being Alive: self-love, self-care and the freedom to thrive. Told as one woman's twelve-week journey: a spiral of beads fills as visitors scroll from week 1 to week 12. They read plain definitions of each idea, compose their own perfect day, and see 20 of her 80 classes completed. Blush, rose and deep berry with a blossom of eight petals, set in Lora. Also a personal manifesto, vision statement or goal tracker.">
 <meta name="description" content="Self-love, self-care and the freedom to thrive. A personal declaration, explained idea by idea.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Work+Sans:wght@400;500&display=swap">
 <style>
@@ -123,13 +123,12 @@ button:disabled{opacity:.45;cursor:default}
 <section class="dark goalband"><div class="wrap">
   <h2>The goal: ten turns of the spiral</h2>
   <p>This is where she is headed. Her declaration calls the goal juicy, meaning exciting enough to pull her forward. It is 80 yoga and fitness classes and 10 weekly check-ins by Friday, February 19, 2027.</p>
-  <p>Each bead is one class, and each full turn is eight classes. Growth comes back round to the same places, a little further out each time.</p>
+  <p>Each bead is one class, filled in once she has done it, and each full turn is eight classes. Growth comes back round to the same places, a little further out each time.</p>
   <div class="goal">
     <svg id="spiral" viewBox="-200 -200 400 400" role="img" aria-label="Spiral of 80 beads, one for each class"></svg>
     <div>
-      <div class="count"><p class="big" id="cn"></p><p id="pace"></p><div class="row"><button class="main" id="c1" type="button">Add a class</button><button id="c0" type="button">Remove one</button></div></div>
-      <div><p class="big" id="wn"></p><p>One honest look back each week.</p><div class="row"><button class="main" id="w1" type="button">Add a check-in</button><button id="w0" type="button">Remove one</button></div></div>
-      <p style="margin:1.6rem 0 0;font-size:.95rem">Your count is kept in this browser only.</p>
+      <div class="count"><p class="big">She has completed twenty classes</p><p id="pace">20 of 80 done, 60 to go.</p></div>
+      <div><p class="big">10 weekly check-ins</p><p style="margin:0">One honest look back each week.</p></div>
     </div>
   </div>
   <h3 style="margin-top:4rem;font-size:1.8rem">Eight ways of being</h3>
@@ -287,7 +286,8 @@ button:disabled{opacity:.45;cursor:default}
 {
 const $=i=>document.getElementById(i);
 const KEY="art-of-being";
-let s={classes:0,weeks:0,way:0,day:{}};
+const DONE=20; // classes she has completed: change this number, and the words "twenty", "20" and "60" in the goal section
+let s={way:0,day:{}};
 try{s=Object.assign(s,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}};
 
@@ -352,19 +352,13 @@ $("ways").innerHTML=ways.map((w,i)=>`<button type="button" data-i="${i}">${w[0]}
 $("ways").addEventListener("click",e=>{const i=e.target.dataset.i;if(i===undefined)return;s.way=+i;save();draw()});
 
 function draw(){
-  const c=s.classes,w=s.weeks,left=80-c;
-  dots.forEach((d,i)=>{d.classList.toggle("on",i<c);d.classList.toggle("lit",i%8===s.way)});
-  $("spiral").setAttribute("aria-label",`Spiral of 80 beads. ${c} filled.`);
-  $("cn").textContent=`${c} of 80 classes`;$("wn").textContent=`${w} of 10 check-ins`;
-  const n=new Date(),days=Math.round((Date.UTC(2027,1,19)-Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
-  const dl=days===1?"1 day":days+" days";
-  $("pace").textContent=!left?"All 80 complete. The spiral is full.":days>7?`${dl} left. That's about ${Math.ceil(left/(days/7))} classes a week from here.`:days>0?`${dl} left, and ${left} to go.`:days===0?`Today is the day. ${left} to go.`:"The date has passed. The practice carries on.";
-  $("c1").disabled=c>=80;$("c0").disabled=c<=0;$("w1").disabled=w>=10;$("w0").disabled=w<=0;
+  dots.forEach((d,i)=>{d.classList.toggle("on",i<DONE);d.classList.toggle("lit",i%8===s.way)});
   [...$("ways").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===s.way));
   $("means").textContent=ways[s.way][1];
 }
-const step=(id,k,d,max)=>$(id).addEventListener("click",()=>{s[k]=Math.min(max,Math.max(0,s[k]+d));save();draw()});
-step("c1","classes",1,80);step("c0","classes",-1,80);step("w1","weeks",1,10);step("w0","weeks",-1,10);
+$("spiral").setAttribute("aria-label",`Spiral of 80 beads. ${DONE} filled, one for each class she has completed.`);
+const n=new Date(),days=Math.round((Date.UTC(2027,1,19)-Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+if(days>0)$("pace").textContent=`${DONE} of 80 done, ${80-DONE} to go, and ${days===1?"1 day":days+" days"} left.`;
 draw();
 }
 </script>
