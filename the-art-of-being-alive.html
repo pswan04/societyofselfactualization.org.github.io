@@ -6,12 +6,12 @@
 <title>The Art of Being Alive | Karen Fowler</title>
 <meta name="claude:search" content="A page that explains a personal declaration called The Art of Being Alive: self-love, self-care and the freedom to thrive. Told as one woman's twelve-week journey: a spiral of beads fills as visitors scroll from week 1 to week 12. They read plain definitions of each idea, compose their own perfect day, and see 20 of her 80 classes completed. Blush, rose and deep berry with a blossom of eight petals, set in Lora. Also a personal manifesto, vision statement or goal tracker.">
 <meta name="description" content="Karen Fowler's twelve-week journey of self-love, self-care and the freedom to thrive. A personal declaration, explained idea by idea.">
-<link rel="canonical" href="https://societyofselfactualization.org/the-art-of-being-alive.html">
+<link rel="canonical" href="https://societyofselfactualization.org/the-art-of-being-alive">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Society of Self Actualization">
 <meta property="og:title" content="The Art of Being Alive">
 <meta property="og:description" content="Karen Fowler's twelve-week journey of self-love, self-care and the freedom to thrive.">
-<meta property="og:url" content="https://societyofselfactualization.org/the-art-of-being-alive.html">
+<meta property="og:url" content="https://societyofselfactualization.org/the-art-of-being-alive">
 <meta property="og:image" content="https://societyofselfactualization.org/the-art-of-being-alive-share.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -352,6 +352,8 @@ button:disabled{opacity:.45;cursor:default}
 
 <script>
 {
+// Show the short address, without .html, when someone arrives by the old link
+if(location.hostname.endsWith("societyofselfactualization.org")&&location.pathname.endsWith(".html"))history.replaceState(null,"",location.pathname.slice(0,-5)+location.search+location.hash);
 const $=i=>document.getElementById(i);
 const KEY="art-of-being";
 const DONE=20; // classes she has completed: change this number, and the words "twenty", "20" and "60" in the goal section
