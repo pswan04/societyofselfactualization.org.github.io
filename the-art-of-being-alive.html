@@ -177,6 +177,14 @@ button:disabled{opacity:.45;cursor:default}
 .signs li{padding:.65rem 0;border-top:1px solid var(--heroline)}
 .signs li:first-child{border:0}
 .because{margin-bottom:1.8rem}
+.insta{display:flex;flex-wrap:wrap;gap:.8rem}
+.dark .quiet{background:none;color:var(--heroink);box-shadow:inset 0 0 0 1px var(--ring)}
+.dark .quiet:hover{background:none;box-shadow:inset 0 0 0 1px var(--herogold)}
+.invite{margin:3.5rem auto 0;padding:clamp(1.8rem,5vw,3rem);border-radius:28px;background:var(--hero);text-align:center}
+.invite p{margin:0 auto;max-width:26ch;font:italic 400 clamp(1.5rem,3.4vw,2.2rem)/1.35 Lora,Georgia,serif;color:var(--heroink);text-wrap:balance}
+.send{display:inline-block;margin:1.2rem 0 0;color:var(--accent);font-weight:500;text-underline-offset:.2em}
+#c-msg{min-height:11rem}
+.reach .name{font:italic 400 1.7rem/1.2 Lora,Georgia,serif;color:var(--herogold)}
 .hero .hook{font:italic 400 clamp(1.45rem,2.6vw,1.8rem)/1.35 Lora,Georgia,serif;color:var(--herogold);text-wrap:balance}
 .onward{margin:3.5rem 0 0;font:italic 400 clamp(1.3rem,2.6vw,1.7rem)/1.4 Lora,Georgia,serif;color:var(--accent);text-wrap:balance}
 .dark .onward{color:var(--herogold)}
@@ -283,7 +291,7 @@ button:disabled{opacity:.45;cursor:default}
     <p class="sub hook">What if you are already the person you long to be?</p>
     <p class="sub">Self-love, self-care and the freedom to thrive.</p>
     <p class="sub">I'm Karen Fowler, and I am someone who puts self-love first. These twelve weeks are only the beginning.</p>
-    <p class="insta"><a class="follow" href="https://www.instagram.com/agr8fulheart/" target="_blank" rel="noopener">Follow the journey on Instagram</a></p>
+    <p class="insta"><a class="follow" href="https://www.instagram.com/agr8fulheart/" target="_blank" rel="noopener">Follow the journey on Instagram</a> <a class="follow quiet" href="#write">Write to me</a></p>
   </div>
   <svg id="art" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
 </header>
@@ -440,7 +448,8 @@ button:disabled{opacity:.45;cursor:default}
     <li><svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path transform="translate(-3 3) scale(.8)" d="M10-28A27 27 0 1 0 27 14A23 23 0 0 1 10-28Z" fill="#A3275C"/><path transform="translate(16 -10) scale(0.7)" fill="#D9688F" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg><b>Rewrite the day.</b> Before you sleep, replay one hard moment the way you wish it had gone. Drift off inside the kinder version.</li>
   </ol>
   <p class="tell">Between here and there, life builds the bridge: a chance meeting, a change of plans, a quiet nudge to go left instead of right. Your part is to stay faithful to the end, and to take the step in front of you.</p>
-  <p class="tell"><b>The twelve weeks that follow are the story she is living into.</b> They are imagined from her declaration, not a diary. If you're curious how it is really unfolding, <a href="#write">ask Karen</a>.</p>
+  <p class="tell"><b>The twelve weeks that follow are the story she is living into.</b> They are imagined from her declaration, not a diary. If you're curious how it is unfolding, <a href="#write" data-topic="I'm curious about the journey">ask Karen</a>.</p>
+  <div class="invite"><p>If you woke tomorrow already living the life you long for, what is the first thing you would see?</p></div>
 </div></section>
 
 <section class="field"><div class="wrap act">
@@ -548,7 +557,7 @@ button:disabled{opacity:.45;cursor:default}
   <h3 class="fill">Write your day</h3>
   <p>Pick a suggestion or type your own. Your day appears as you go, ready to copy.</p>
   <div class="day"><div id="parts"></div>
-  <div class="page"><h3>My perfect day</h3><p id="story" style="margin-top:1rem"></p><button class="main" id="copy" type="button">Copy my day</button><p id="said" role="status"></p></div></div>
+  <div class="page"><h3>My perfect day</h3><p id="story" style="margin-top:1rem"></p><button class="main" id="copy" type="button">Copy my day</button><a class="send" id="share" href="#write">Share it with Karen</a><p id="said" role="status"></p></div></div>
 </div></section>
 
 <section><div class="wrap act">
@@ -610,8 +619,9 @@ button:disabled{opacity:.45;cursor:default}
 
 <section class="dark reach" id="write"><div class="wrap">
   <div>
-    <h2>What is your lifestyle saying?</h2>
-    <p>Tell us what is on your heart. Share your perfect day, ask about the journey, or simply say hello.</p>
+    <h2>The door is open.</h2>
+    <p>If something here speaks to you, I'd love to hear what it is.</p>
+    <p class="name">Karen</p>
   </div>
   <div class="card" id="card">
     <form id="contact" action="https://api.web3forms.com/submit" method="POST">
@@ -625,6 +635,7 @@ button:disabled{opacity:.45;cursor:default}
       </div></fieldset>
       <div class="float"><input id="c-name" name="name" placeholder=" " required maxlength="100" autocomplete="name"><label for="c-name">Your name</label></div>
       <div class="float"><input id="c-email" name="email" type="email" placeholder=" " required maxlength="200" autocomplete="email"><label for="c-email">Your email</label></div>
+      <div class="float"><input id="c-phone" name="phone" type="tel" placeholder=" " maxlength="40" autocomplete="tel"><label for="c-phone">Phone (optional)</label></div>
       <div class="float"><textarea id="c-msg" name="message" placeholder=" " required maxlength="4000"></textarea><label for="c-msg">Your message</label></div>
       <button class="main" type="submit">Send my message</button>
       <p id="sent" role="status"></p>
@@ -698,6 +709,15 @@ function walk(){
 let due=0;const soon=()=>{if(!due)due=requestAnimationFrame(()=>{due=0;walk()})};
 addEventListener("scroll",soon,{passive:true});addEventListener("resize",soon);walk();
 
+// Invitations: carry the reader's topic, opening words or perfect day to the contact form
+const begin=(topic,text)=>{
+  const f=$("contact");if(!f)return;
+  const pick=[...f.elements.topic].find(o=>o.value===topic);if(pick)pick.checked=true;
+  const m=$("c-msg");if(text&&(!m.value.trim()||m.value===m.dataset.start)){m.value=text;m.dataset.start=text}
+};
+document.addEventListener("click",e=>{const a=e.target.closest("[data-topic]");if(a)begin(a.dataset.topic,a.dataset.start)});
+$("share").addEventListener("click",()=>begin("My perfect day","My perfect day. "+story()));
+
 // Contact form
 $("contact").addEventListener("submit",async e=>{
   e.preventDefault();
@@ -706,7 +726,7 @@ $("contact").addEventListener("submit",async e=>{
   try{
     const res=await fetch(f.action,{method:"POST",headers:{Accept:"application/json"},body:data});
     if(!(await res.json()).success)throw 0;
-    $("card").innerHTML=`<div class="thanks" tabindex="-1" role="status"><svg viewBox="-200 -200 400 400" aria-hidden="true">${petal(192,62,0,"#D05F86")+petal(120,42,22.5,"#EE93A8")+petal(72,26,0,"#FFB9B0")}</svg><h3>Thank you for reaching out</h3><p>Your message is on its way to us.</p></div>`;
+    $("card").innerHTML=`<div class="thanks" tabindex="-1" role="status"><svg viewBox="-200 -200 400 400" aria-hidden="true">${petal(192,62,0,"#D05F86")+petal(120,42,22.5,"#EE93A8")+petal(72,26,0,"#FFB9B0")}</svg><h3>Thank you for reaching out</h3><p>Your message is on its way to me.</p></div>`;
     $("card").firstChild.focus();
   }catch(err){$("sent").textContent="That didn't send. Please try again in a moment.";b.disabled=false}
 });
