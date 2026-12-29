@@ -174,6 +174,16 @@ button:disabled{opacity:.45;cursor:default}
 .signs li{padding:.65rem 0;border-top:1px solid var(--heroline)}
 .signs li:first-child{border:0}
 .because{margin-bottom:1.8rem}
+.ico{display:block;width:84px;height:84px;margin:0 0 1rem}
+.daily .ico{width:76px;height:76px}
+.week .ico{width:88px;height:88px}
+@media (min-width:821px){.week{position:relative;padding-left:120px}.week .ico{position:absolute;left:0}}
+.side{align-self:start}
+.side .grow{margin:1.6rem 0 0;max-width:340px}
+@media (min-width:821px){.side{position:sticky;top:3rem}}
+.pic.wide{max-width:none}
+.pic.day-arc{margin:3.5rem 0 1rem}
+.pic.sea{max-width:420px;border-radius:24px;margin-bottom:1.8rem}
 .sweet{list-style:none;margin:2.2rem 0 2.5rem;padding:0;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:1.2rem;align-items:center;text-align:center}
 .sweet li{padding:1.4rem;color:var(--heromute)}
 .sweet .mid{padding:1.8rem;border:1px solid var(--herogold);border-radius:28px;background:linear-gradient(150deg,rgba(255,185,176,.2),rgba(255,185,176,.05) 60%)}
@@ -246,7 +256,8 @@ button:disabled{opacity:.45;cursor:default}
 </header>
 <main>
 <section class="mine"><div class="wrap">
-  <h2>Why I'm doing this</h2>
+  <div class="side"><h2>Why I'm doing this</h2>
+  <svg class="pic grow" viewBox="0 -14 340 196" fill="none" aria-hidden="true"><path d="M8 176H332" stroke="#EBA3B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 176V138" stroke="#D9688F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 176V116M140 160C124 160 116 151 114 140C128 141 137 148 140 160M140 152C156 152 164 143 166 132C152 133 143 140 140 152" stroke="#D9688F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M258 176V96M258 160C242 160 234 151 232 140C246 141 255 148 258 160M258 152C274 152 282 143 284 132C270 133 261 140 258 152" stroke="#D9688F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="258" cy="66" r="56" fill="#EBA3B8" opacity="0.28" /><path d="M196 49L187 47M205 30L196 25M219 15L213 7M237 5L234 -4M258 2L258 -8M279 5L282 -4M297 15L303 7M311 30L320 25M320 49L329 47" stroke="#D9688F" stroke-width="3" stroke-linecap="round"/><g transform="translate(46 140) scale(.6)"><path transform="rotate(0)" fill="#EBA3B8" d="M0 0C17 -19 14 -46 0 -62C-14 -46 -17 -19 0 0Z"/><path transform="rotate(-14)" fill="#D9688F" d="M0 0C13 -14 10 -36 0 -48C-10 -36 -13 -14 0 0Z"/><path transform="rotate(14)" fill="#D9688F" d="M0 0C13 -14 10 -36 0 -48C-10 -36 -13 -14 0 0Z"/></g><g transform="translate(140 118) scale(.72)"><path transform="rotate(-34)" fill="#EBA3B8" d="M0 0C20 -20 16 -51 0 -68C-16 -51 -20 -20 0 0Z"/><path transform="rotate(34)" fill="#EBA3B8" d="M0 0C20 -20 16 -51 0 -68C-16 -51 -20 -20 0 0Z"/><path transform="rotate(-17)" fill="#D9688F" d="M0 0C20 -20 16 -51 0 -68C-16 -51 -20 -20 0 0Z"/><path transform="rotate(17)" fill="#D9688F" d="M0 0C20 -20 16 -51 0 -68C-16 -51 -20 -20 0 0Z"/><path transform="rotate(0)" fill="#A3275C" d="M0 0C20 -20 16 -51 0 -68C-16 -51 -20 -20 0 0Z"/></g><g transform="translate(258 98) scale(0.98)"><path transform="rotate(-78)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(78)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-52)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(52)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-28)" fill="#D9688F" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(28)" fill="#D9688F" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(0)" fill="#A3275C" d="M0 0C22 -23 18 -58 0 -78C-18 -58 -22 -23 0 0Z"/></g></svg></div>
   <div>
     <p class="vision sacred">This is a sacred act to change my life.</p>
     <p class="vision then">I have taken on a new identity. I am someone who puts self-love first.</p>
@@ -352,9 +363,9 @@ button:disabled{opacity:.45;cursor:default}
   </ul>
   <h3 class="why">Love yourself through the day</h3>
   <ul class="daily">
-    <li><b>When you wake</b> Give thanks before you reach for your phone. Remember to be thankful for you.</li>
-    <li><b>At the mirror</b> Look into your own eyes, and speak to yourself the way you speak to someone you adore.</li>
-    <li><b>Before you sleep</b> Put down what you couldn't fix today. Drift off with one beautiful moment in mind.</li>
+    <li><svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#FFB9B0" opacity="0.14" /><path d="M-32 16H32" stroke="#FFB9B0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-17 16A17 17 0 0 1 17 16Z" fill="#FFB9B0"/><path d="M-24 12L-32 10M-19 2L-26 -4M-11 -5L-15 -13M-0 -8L-0 -17M11 -5L15 -13M19 2L26 -4M24 12L32 10" stroke="#FFB9B0" stroke-width="3.5" stroke-linecap="round"/></svg><b>When you wake</b> Give thanks before you reach for your phone. Remember to be thankful for you.</li>
+    <li><svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#FFB9B0" opacity="0.14" /><ellipse cx="0" cy="-9" rx="19" ry="23" fill="#8A3560" stroke="#FFB9B0" stroke-width="4"/><path d="M0 16V33" stroke="#FFB9B0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(0 -8) scale(0.85)" fill="#F092A8" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg><b>At the mirror</b> Look into your own eyes, and speak to yourself the way you speak to someone you adore.</li>
+    <li><svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#FFB9B0" opacity="0.14" /><path d="M10-28A27 27 0 1 0 27 14A23 23 0 0 1 10-28Z" fill="#FFB9B0"/><circle cx="20" cy="-14" r="2.5" fill="#F092A8" opacity="1" /><circle cx="28" cy="-2" r="1.8" fill="#F092A8" opacity="1" /></svg><b>Before you sleep</b> Put down what you couldn't fix today. Drift off with one beautiful moment in mind.</li>
   </ul>
   <p class="ask plant">What tiny act of joy could you choose today?</p>
   <p class="next">That is why Karen's journey starts here. The twelve weeks that follow are a story imagined from her declaration, not a diary.</p>
@@ -367,6 +378,7 @@ button:disabled{opacity:.45;cursor:default}
     <p class="sub2">Weeks 1 to 5: she remembers her worth</p>
     <blockquote>My vision is a world where people prioritize self-love and self-care, embody an elevated self-concept and recognize their inherent worth. I believe ultimate freedom comes from knowing our value, trusting ourselves and creating a life we genuinely love living.</blockquote>
     <article class="week" data-w="1">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-30 14H20V24H-30Z" fill="#D9688F"/><circle cx="20" cy="10" r="14" fill="#A3275C" opacity="1" /><circle cx="20" cy="10" r="8" fill="#EBA3B8" opacity="1" /><circle cx="20" cy="10" r="3" fill="#A3275C" opacity="1" /></svg>
       <p class="no">Week 1</p>
       <h3>She starts before she feels ready</h3>
       <p class="tale">She unrolls her mat with the list still unfinished. For once she doesn't wait until she has earned the hour. She simply takes it.</p>
@@ -374,6 +386,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: rest on a day when you have finished nothing, without calling it laziness.</p>
     </article>
     <article class="week" data-w="2">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-26-24H26A6 6 0 0 1 32-18V8A6 6 0 0 1 26 14H-4L-16 27V14H-26A6 6 0 0 1-32 8V-18A6 6 0 0 1-26-24Z" fill="#D9688F"/><path transform="translate(0 -3) scale(0.95)" fill="#FFF1F1" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg>
       <p class="no">Week 2</p>
       <h3>The old voice turns up</h3>
       <p class="tale">The excitement thins out, and a familiar voice says she'll quit like last time. She doesn't argue with it. She answers the way she'd answer a friend, and goes to class.</p>
@@ -381,6 +394,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: after a mistake, speak to yourself the way you would speak to a close friend.</p>
     </article>
     <article class="week" data-w="3">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><rect x="-26" y="-22" width="52" height="48" rx="7" fill="#FFF7F8"/><path d="M-26-8V-15A7 7 0 0 1-19-22H19A7 7 0 0 1 26-15V-8Z" fill="#A3275C"/><path d="M-12-28V-18M12-28V-18" stroke="#A3275C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(0 10) scale(0.9)" fill="#D9688F" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg>
       <p class="no">Week 3</p>
       <h3>Her calendar changes shape</h3>
       <p class="tale">Her classes go in first, and everything else moves around them. A few people notice. Nothing falls apart.</p>
@@ -388,6 +402,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: book the class first, then fit the errands around it.</p>
     </article>
     <article class="week" data-w="4">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><ellipse cx="0" cy="-9" rx="20" ry="24" fill="#FFF7F8" stroke="#A3275C" stroke-width="5"/><path d="M0 17V34" stroke="#A3275C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(0 -8) scale(0.85)" fill="#D9688F" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg>
       <p class="no">Week 4</p>
       <h3>She catches a new sentence</h3>
       <p class="tale">Someone asks how it's going. She hears herself say “I practice” instead of “I'm trying to”. It's a small change of words, and she stands differently after saying it.</p>
@@ -395,6 +410,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: replace “I'm trying to be someone who keeps promises” with “I keep promises to myself”, then keep a small one today.</p>
     </article>
     <article class="week" data-w="5">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><circle r="28" fill="#FFF7F8" stroke="#A3275C" stroke-width="5"/><path d="M15-15L5 5L-5-5Z" fill="#A3275C"/><path d="M-15 15L-5-5L5 5Z" fill="#EBA3B8"/></svg>
       <p class="no">Week 5</p>
       <h3>She stops asking permission</h3>
       <p class="tale">There's a decision she would usually run past three people. This time she sits with it, listens, and makes it herself.</p>
@@ -411,6 +427,7 @@ button:disabled{opacity:.45;cursor:default}
     <p class="sub2">Weeks 6 to 9: she becomes the woman she envisions</p>
     <blockquote>I am mastering the Art of Being by embodying unconditional self-love and creating my own version of the perfect day. Rooted in Natural Hygiene and self-realization, I consciously occupy the state of the woman I envision, honoring my needs and thriving in my feminine energy.</blockquote>
     <article class="week" data-w="6">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M0-10C-8-18-28-14-27 6C-26 22-12 34 0 27C12 34 26 22 27 6C28-14 8-18 0-10Z" fill="#D9688F"/><path d="M0-10C0-18 2-24 6-28" stroke="#A3275C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5-18C8-28 18-31 26-29C24-20 15-15 5-18Z" fill="#A3275C"/></svg>
       <p class="no">Week 6</p>
       <h3>She returns to simple things</h3>
       <p class="tale">Halfway. She's tired, and the answer isn't to push harder. It's fruit in the morning, sun on her face, and lights out early.</p>
@@ -418,6 +435,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: eat something fresh, get outside early, and go to bed when you're tired. It is a way of living, not a replacement for medical care.</p>
     </article>
     <article class="week" data-w="7">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><ellipse cx="0" cy="16" rx="34" ry="11" stroke="#EBA3B8" stroke-width="3.5"/><ellipse cx="0" cy="16" rx="22" ry="7" stroke="#D9688F" stroke-width="3.5"/><ellipse cx="0" cy="16" rx="10" ry="3" stroke="#A3275C" stroke-width="3.5"/><path transform="translate(0 -14) scale(1)" fill="#A3275C" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg>
       <p class="no">Week 7</p>
       <h3>It gets quiet</h3>
       <p class="tale">At the end of class she stays on the mat after the others have gone. There is no role to play and nobody to impress. She likes who is there.</p>
@@ -425,6 +443,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: sit quietly for ten minutes and notice what remains when there is nobody to be for anyone else.</p>
     </article>
     <article class="week" data-w="8">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><g transform="translate(0 22) scale(0.6)"><path transform="rotate(-78)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(78)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-52)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(52)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-28)" fill="#D9688F" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(28)" fill="#D9688F" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(0)" fill="#A3275C" d="M0 0C22 -23 18 -58 0 -78C-18 -58 -22 -23 0 0Z"/></g></svg>
       <p class="no">Week 8</p>
       <h3>She lives as her now</h3>
       <p class="tale">She has been picturing a woman who is grounded, warm and unhurried. This week she stops waiting to meet her, and starts choosing what that woman would choose.</p>
@@ -432,6 +451,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: at each crossroads in the day, pause and ask, “What does the woman I envision do here?”</p>
     </article>
     <article class="week" data-w="9">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path transform="translate(0 -16) scale(1.15)" fill="#A3275C" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/><path d="M-30 6H30C28 24 16 31 0 31C-16 31-28 24-30 6Z" fill="#D9688F"/></svg>
       <p class="no">Week 9</p>
       <h3>She lets herself be helped</h3>
       <p class="tale">Someone offers a hand and she feels the old reflex to say she's fine. She says “thank you” instead. Receiving turns out to be a strength of its own.</p>
@@ -452,6 +472,7 @@ button:disabled{opacity:.45;cursor:default}
     <li><b>Protect it.</b> Name what usually gets in the way. Decide now what you'll say no to, and who you can ask for help.</li>
     <li><b>Live it, then adjust.</b> Try your day this week. That night, keep what gave you energy and change one thing that didn't.</li>
   </ol>
+  <svg class="pic wide day-arc" viewBox="0 -20 1000 230" fill="none" aria-hidden="true"><path d="M20 196H980" stroke="#EBA3B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 167L82 161L86 155L91 150L97 144L103 139L109 133L117 128L125 123L133 118L142 113L152 108L162 103L173 99L184 94L196 90L208 86L221 82L234 78L247 75L261 71L275 68L290 65L305 62L320 60L335 57L351 55L367 53L383 52L400 50L416 49L433 48L449 47L466 46L483 46L500 46L517 46L534 46L551 47L567 48L584 49L600 50L617 52L633 53L649 55L665 57L680 60L695 62L710 65L725 68L739 71L753 75L766 78L779 82L792 86L804 90L816 94L827 99L838 103L848 108L858 113L867 118L875 123L883 128L891 133L897 139L903 144L909 150L914 155L918 161L922 167L925 173L927 178" stroke="#EBA3B8" stroke-width="4" stroke-dasharray="1 13" stroke-linecap="round"/><path d="M38 196A34 34 0 0 1 106 196Z" fill="#F0899A"/><path d="M29 188L16 186M37 170L26 162M52 157L46 145M72 152L72 139M92 157L98 145M107 170L118 162M115 188L128 186" stroke="#F0899A" stroke-width="5" stroke-linecap="round"/><circle cx="305" cy="62" r="32" fill="#F0899A" opacity="1" /><path d="M347 62L361 62M341 83L353 90M326 98L333 110M305 104L305 118M284 98L277 110M269 83L257 90M263 62L249 62M269 41L257 34M284 26L277 14M305 20L305 6M326 26L333 14M341 41L353 34" stroke="#F0899A" stroke-width="5" stroke-linecap="round"/><circle cx="730" cy="69" r="32" fill="#D9688F" opacity="1" /><path transform="translate(752 89) scale(0.7)" fill="#F3C3D0" d="M-50 24A22 22 0 0 1-46-19A32 32 0 0 1 14-31A26 26 0 0 1 50-8A17 17 0 0 1 50 24Z"/><path transform="translate(914 150) scale(1.35)" d="M10-28A27 27 0 1 0 27 14A23 23 0 0 1 10-28Z" fill="#A3275C"/></svg>
   <h3 class="fill">Write your day</h3>
   <p>Pick a suggestion or type your own. Your day appears as you go, ready to copy.</p>
   <div class="day"><div id="parts"></div>
@@ -465,6 +486,7 @@ button:disabled{opacity:.45;cursor:default}
     <p class="sub2">Weeks 10 to 12: she gives from what she has</p>
     <blockquote>I inspire others to recognize their own worth, prioritize themselves and create lives they love. I lead by example, walk my talk and give from overflow. I share my journey and invite interested people to explore their own vision.</blockquote>
     <article class="week" data-w="10">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-24-8H18C17 14 11 27-3 27C-17 27-23 14-24-8Z" fill="#D9688F"/><path d="M18-1C32-4 32 16 14 14" stroke="#D9688F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(-3 -19) scale(0.8)" fill="#A3275C" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/><path d="M-24-8C-31-7-32 4-32 13C-32 19-24 19-24 13C-24 6-22 0-18-8Z" fill="#A3275C"/></svg>
       <p class="no">Week 10</p>
       <h3>There is more than enough</h3>
       <p class="tale">She has energy left at the end of the day. When she gives now, it costs her nothing, and she can tell the difference.</p>
@@ -472,6 +494,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: before you say yes, check whether you're offering energy you have or energy you'll have to borrow.</p>
     </article>
     <article class="week" data-w="11">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-26-26H8A6 6 0 0 1 14-20V-6A6 6 0 0 1 8 0H-12L-22 9V0H-26A6 6 0 0 1-32-6V-20A6 6 0 0 1-26-26Z" fill="#D9688F"/><path d="M-4 5H26A6 6 0 0 1 32 11V21A6 6 0 0 1 26 27H22V35L13 27H-4A6 6 0 0 1-10 21V11A6 6 0 0 1-4 5Z" fill="#A3275C"/></svg>
       <p class="no">Week 11</p>
       <h3>People begin to ask</h3>
       <p class="tale">She hasn't been giving advice, but people ask what has changed. She tells them the truth, hard weeks included, because her life and her message now match.</p>
@@ -479,6 +502,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="try">In practice: don't recommend anything you've stopped doing yourself.</p>
     </article>
     <article class="week" data-w="12">
+      <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-18 28V-12A18 18 0 0 1 18-12V28Z" fill="#FFF7F8" stroke="#A3275C" stroke-width="5" stroke-linejoin="round"/><path d="M-18 28V-12C-17-24-10-29-3-29V36Z" fill="#D9688F"/><circle cx="-8" cy="2" r="2.5" fill="#FFF1F1" opacity="1" /><path transform="translate(7.5 2) scale(0.4)" fill="#A3275C" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/></svg>
       <p class="no">Week 12</p>
       <h3>She holds the door open</h3>
       <p class="tale">The last bead goes on. She shares her story, asks others what they long for, and leaves them free to choose. Then she turns toward Mexico, at home in her body.</p>
@@ -489,7 +513,7 @@ button:disabled{opacity:.45;cursor:default}
 </div></section>
 
 <section class="field"><div class="wrap two">
-  <div><h2>Where it leads Karen</h2>
+  <div><svg class="pic sea" viewBox="0 -12 480 182" fill="none" aria-hidden="true"><path d="M168 96A72 72 0 0 1 312 96Z" fill="#F0899A"/><path d="M157 84L139 82M164 61L147 54M176 41L163 29M194 25L185 10M216 15L211 -2M240 12L240 -6M264 15L269 -2M286 25L295 10M304 41L317 29M316 61L333 54M323 84L341 82" stroke="#F0899A" stroke-width="5" stroke-linecap="round"/><path d="M0 98Q20 89 40 98T80 98Q100 89 120 98T160 98Q180 89 200 98T240 98Q260 89 280 98T320 98Q340 89 360 98T400 98Q420 89 440 98T480 98V170H0Z" fill="#EBA3B8" opacity="1"/><path d="M0 120Q20 111 40 120T80 120Q100 111 120 120T160 120Q180 111 200 120T240 120Q260 111 280 120T320 120Q340 111 360 120T400 120Q420 111 440 120T480 120V170H0Z" fill="#D9688F" opacity="0.8"/><path d="M0 144Q20 135 40 144T80 144Q100 135 120 144T160 144Q180 135 200 144T240 144Q260 135 280 144T320 144Q340 135 360 144T400 144Q420 135 440 144T480 144V170H0Z" fill="#A3275C" opacity="0.85"/><g transform="translate(240 132) scale(0.62)"><path transform="rotate(-78)" fill="#F6D3DC" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(78)" fill="#F6D3DC" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-52)" fill="#F6D3DC" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(52)" fill="#F6D3DC" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-28)" fill="#FFF1F1" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(28)" fill="#FFF1F1" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(0)" fill="#FFFFFF" d="M0 0C22 -23 18 -58 0 -78C-18 -58 -22 -23 0 0Z"/></g></svg><h2>Where it leads Karen</h2>
   <p><q>I am my number-one priority. I honor my needs, receive support, protect my time and act from inherent worth. I return to Mexico grounded in my body, living in integrity with what I teach.</q></p>
   <p>The twelve weeks close on February 19. Eighty classes is the test of stamina. The real stretch is putting herself first without guilt, and letting other people support her.</p>
   <p>February 19 is a milestone, not a finish line. Putting self-love first is who Karen is now, and she carries it on from there.</p></div>
