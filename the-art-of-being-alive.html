@@ -133,6 +133,10 @@ button:disabled{opacity:.45;cursor:default}
 .how li{counter-increment:s;position:relative;padding-left:3.6rem}
 .how li:before{content:counter(s);position:absolute;left:0;top:0;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--accent);color:var(--on);font:500 1.2rem/2.5rem Lora,Georgia,serif;text-align:center}
 .how b{display:block;font:400 1.35rem/1.35 Lora,Georgia,serif;margin-bottom:.3rem;padding-top:.3rem}
+.lift{grid-template-columns:1fr;gap:1.5rem;margin:0;color:var(--heromute)}
+.lift li:before{background:var(--herogold);color:#4A0F2E}
+.lift b{color:var(--heroink)}
+.care{margin-top:3.5rem;padding-top:2.5rem;border-top:1px solid var(--heroline)}
 .fill{font-size:1.8rem;margin:4rem 0 .8rem}
 .reach{border-bottom:1px solid var(--heroline)}
 .reach .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,5rem);align-items:center}
@@ -212,10 +216,18 @@ button:disabled{opacity:.45;cursor:default}
   <h2>Self-love and <span style="white-space:nowrap">self-care</span> come first</h2>
   <div class="two first">
     <div><h3>What is self-love?</h3>
-    <p>Self-love is staying on your own side. It means treating yourself as someone who matters, on good days and bad ones, without having to earn it first.</p>
-    <p>It is a decision more than a feeling. You can make it on a day when you don't like yourself very much, and that may be the day it counts most.</p></div>
-    <div><h3>What is self-care?</h3>
-    <p>Self-care is self-love in action. It is how you feed, rest, move and protect yourself, and it shows in your calendar, your kitchen and your bedtime.</p>
+    <p>Self-love is taking 100% responsibility for your own life, including how you meet your low moments. It is more than surviving the day. It is alchemy: turning a heavy moment into fresh inspiration.</p>
+    <p>That doesn't mean pushing your feelings down or denying them. You let yourself feel what is there. Then, when you're ready, you choose what comes next.</p></div>
+    <div><h3>How to lift a low moment</h3>
+    <ol class="how lift">
+      <li><b>Notice it kindly.</b> When you feel off, it often begins in the mind. Name the feeling and the thought beneath it, without judging yourself.</li>
+      <li><b>Ask a better question.</b> “Do I want to stay here, or reach for something more inspired?” The answer can be very gentle.</li>
+      <li><b>Choose one tiny act.</b> Do something that helps you remember the joy of being alive, even if it's only planting a flower.</li>
+    </ol></div>
+  </div>
+  <div class="two first care">
+    <h3>What is self-care?</h3>
+    <div><p>Self-care is self-love in action. It is how you feed, rest, move and protect yourself, and it shows in your calendar, your kitchen and your bedtime.</p>
     <p>It isn't a treat for when the work is done. It is the everyday upkeep of the person who does the work.</p></div>
   </div>
   <h3 class="why">Why make them a priority?</h3>
@@ -245,7 +257,7 @@ button:disabled{opacity:.45;cursor:default}
       <p class="no">Week 2</p>
       <h3>The old voice turns up</h3>
       <p class="tale">The excitement thins out, and a familiar voice says she'll quit like last time. She doesn't argue with it. She answers the way she'd answer a friend, and goes to class.</p>
-      <p><b>Self-love.</b> This is the week it stops being a feeling and becomes a decision. She stays on her own side even when the enthusiasm has gone.</p>
+      <p><b>Self-love.</b> This is the week it becomes a practice. When the enthusiasm fades, she lets herself feel it. Then she asks what would lift her, even a little.</p>
       <p class="try">In practice: after a mistake, speak to yourself the way you would speak to a close friend.</p>
     </article>
     <article class="week" data-w="3">
@@ -477,7 +489,7 @@ const ways=[
 ["Creative","Treating your life as something you make. When the usual way doesn't fit, you invent another."],
 ["Courageous","Feeling the fear and telling the truth anyway. Often it is one sentence you've been avoiding."],
 ["Resilient","Coming back. It isn't never falling, it's how kindly and how soon you return."],
-["Self-loving","Staying on your own side, most of all when you've disappointed yourself."],
+["Self-loving","Taking full responsibility for your own joy. You let yourself feel a low moment, then choose one tiny act that lifts you."],
 ["Present","Being where your body is. One breath and one conversation at a time."],
 ["Receptive","Letting good things in: help, praise, rest and love, without rushing to repay them."],
 ["Feminine","Leading with softness and intuition, and trusting that gentle is not the same as weak."],
