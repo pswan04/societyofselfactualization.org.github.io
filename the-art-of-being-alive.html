@@ -177,6 +177,18 @@ button:disabled{opacity:.45;cursor:default}
 .signs li{padding:.65rem 0;border-top:1px solid var(--heroline)}
 .signs li:first-child{border:0}
 .because{margin-bottom:1.8rem}
+.law{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center;margin-top:1rem}
+.law .lead{color:var(--accent);text-wrap:balance}
+.law .loop{max-width:440px;margin:0 auto}
+.lab{font:italic 400 30px Lora,Georgia,serif;fill:var(--ink)}
+.law .simple{text-wrap:balance;font:italic 400 1.45rem/1.4 Lora,Georgia,serif;color:var(--accent)}
+.same{margin-top:3.5rem;font:400 1.35rem/1.4 Lora,Georgia,serif}
+.assumes{margin:1.8rem 0 0;font:italic 400 clamp(1.5rem,3.2vw,2rem)/1.35 Lora,Georgia,serif;color:var(--accent);text-wrap:balance}
+.assumes span{display:block;font:500 1rem/1.5 "Work Sans",system-ui,sans-serif;color:var(--mute)}
+.contract .iam{margin:3rem auto 1.6rem;max-width:44ch;font-size:1.1rem;text-align:center;text-wrap:balance}
+.contract .blank{margin:0 auto;text-align:center;font:italic 400 clamp(1.9rem,4.8vw,3.1rem)/1.3 Lora,Georgia,serif;color:var(--accent)}
+.blank span{display:inline-block;width:min(46vw,9em);border-bottom:2px solid var(--gold)}
+@media (max-width:820px){.law{grid-template-columns:minmax(0,1fr)}.law .loop{max-width:340px}}
 .insta{display:flex;flex-wrap:wrap;gap:.8rem}
 .dark .quiet{background:none;color:var(--heroink);box-shadow:inset 0 0 0 1px var(--ring)}
 .dark .quiet:hover{background:none;box-shadow:inset 0 0 0 1px var(--herogold)}
@@ -334,8 +346,17 @@ button:disabled{opacity:.45;cursor:default}
 
 <section><div class="wrap">
   <h2>My value is who I am being, not what I am doing.</h2>
-  <p>Her journey begins with this sentence. Most of us learn it the other way round: do enough, and one day you will be enough. The Art of Being Alive starts from enough. You still act, often with more energy, but the action expresses your worth instead of trying to earn it.</p>
-  <p>The same moment can be lived from either place. Over twelve weeks, she practices moving from the first to the second.</p>
+  <div class="law">
+    <div>
+      <p class="lead">What you believe about yourself, you live.</p>
+      <p>Say you believe, “I'm not good enough.” You feel small, so you stay quiet and you don't try. Nothing changes. Then you think, “See? I was right.”</p>
+      <p>Now say you believe, “I am enough.” You feel calm, so you speak up and you try. Now something good has a chance to happen.</p>
+      <p class="simple">Same person. Same day. Different belief.</p>
+      <p>That's why Karen changed the belief first. “I'll be enough one day” became “I am enough now.”</p>
+    </div>
+    <svg class="pic loop" viewBox="70 40 500 420" fill="none" role="img" aria-label="A circle: I believe, I feel, I act, I live, and round again"><circle cx="320" cy="250" r="86" fill="#EBA3B8" opacity="0.35" /><g transform="translate(320 290) scale(1.15)"><path transform="rotate(-78)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(78)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-52)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(52)" fill="#EBA3B8" d="M0 0C22 -21 18 -52 0 -70C-18 -52 -22 -21 0 0Z"/><path transform="rotate(-28)" fill="#D9688F" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(28)" fill="#D9688F" d="M0 0C22 -22 18 -56 0 -74C-18 -56 -22 -22 0 0Z"/><path transform="rotate(0)" fill="#A3275C" d="M0 0C22 -23 18 -58 0 -78C-18 -58 -22 -23 0 0Z"/></g><path d="M387 99A165 165 0 0 1 471 183M474 167L471 183L457 175" stroke="#D9688F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M471 317A165 165 0 0 1 387 401M403 404L387 401L395 387" stroke="#D9688F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M253 401A165 165 0 0 1 169 317M166 333L169 317L183 325" stroke="#D9688F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M169 183A165 165 0 0 1 253 99M237 96L253 99L245 113" stroke="#D9688F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><g class="lab"><text x="320" y="95" text-anchor="middle">I believe</text><text x="485" y="260" text-anchor="middle">I feel</text><text x="320" y="425" text-anchor="middle">I act</text><text x="155" y="260" text-anchor="middle">I live</text></g></svg>
+  </div>
+  <p class="same">Here is how that looks in real life.</p>
   <div class="shift" id="shift"></div>
   <p class="onward">So what opens up when you stop waiting to be enough?</p>
 </div></section>
@@ -458,6 +479,7 @@ button:disabled{opacity:.45;cursor:default}
     <h2>Vision</h2>
     <p class="sub2">Weeks 1 to 5: she remembers her worth</p>
     <blockquote>My vision is a world where people prioritize self-love and self-care, embody an elevated self-concept and recognize their inherent worth. I believe ultimate freedom comes from knowing our value, trusting ourselves and creating a life we genuinely love living.</blockquote>
+    <p class="assumes"><span>She believes</span> I matter, just as I am.</p>
     <article class="week" data-w="1">
       <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-30 14H20V24H-30Z" fill="#D9688F"/><circle cx="20" cy="10" r="14" fill="#A3275C" opacity="1" /><circle cx="20" cy="10" r="8" fill="#EBA3B8" opacity="1" /><circle cx="20" cy="10" r="3" fill="#A3275C" opacity="1" /></svg>
       <p class="no">Week 1</p>
@@ -507,6 +529,7 @@ button:disabled{opacity:.45;cursor:default}
     <h2>Purpose</h2>
     <p class="sub2">Weeks 6 to 9: she becomes the woman she envisions</p>
     <blockquote>I am mastering the Art of Being by embodying unconditional self-love and creating my own version of the perfect day. Rooted in Natural Hygiene and self-realization, I consciously occupy the state of the woman I envision, honoring my needs and thriving in my feminine energy.</blockquote>
+    <p class="assumes"><span>She believes</span> I am already the woman I want to be.</p>
     <article class="week" data-w="6">
       <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M0-10C-8-18-28-14-27 6C-26 22-12 34 0 27C12 34 26 22 27 6C28-14 8-18 0-10Z" fill="#D9688F"/><path d="M0-10C0-18 2-24 6-28" stroke="#A3275C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5-18C8-28 18-31 26-29C24-20 15-15 5-18Z" fill="#A3275C"/></svg>
       <p class="no">Week 6</p>
@@ -566,6 +589,7 @@ button:disabled{opacity:.45;cursor:default}
     <h2>Service</h2>
     <p class="sub2">Weeks 10 to 12: she gives from what she has</p>
     <blockquote>I inspire others to recognize their own worth, prioritize themselves and create lives they love. I lead by example, walk my talk and give from overflow. I share my journey and invite interested people to explore their own vision.</blockquote>
+    <p class="assumes"><span>She believes</span> I have plenty to give.</p>
     <article class="week" data-w="10">
       <svg class="ico" viewBox="-48 -48 96 96" fill="none" aria-hidden="true"><circle cx="0" cy="0" r="46" fill="#EBA3B8" opacity="0.38" /><path d="M-24-8H18C17 14 11 27-3 27C-17 27-23 14-24-8Z" fill="#D9688F"/><path d="M18-1C32-4 32 16 14 14" stroke="#D9688F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(-3 -19) scale(0.8)" fill="#A3275C" d="M0 11C-5 6-15 0-15-8C-15-15-4-17 0-9C4-17 15-15 15-8C15 0 5 6 0 11Z"/><path d="M-24-8C-31-7-32 4-32 13C-32 19-24 19-24 13C-24 6-22 0-18-8Z" fill="#A3275C"/></svg>
       <p class="no">Week 10</p>
@@ -615,6 +639,8 @@ button:disabled{opacity:.45;cursor:default}
 <section class="contract"><div class="wrap">
   <blockquote>I am a creative, courageous, resilient leader.</blockquote>
   <p class="sign">Karen Fowler</p>
+  <p class="iam">What you say after “I am” is what you start to believe. So say something kind.</p>
+  <p class="blank">I am <span aria-label="blank, for you to fill in"></span></p>
 </div></section>
 
 <section class="dark reach" id="write"><div class="wrap">
@@ -667,7 +693,7 @@ const moments=[
 ["You miss a class","I've ruined it. I never stick to anything.","I missed one. I'm going tomorrow."],
 ["Someone praises you","Oh, it was nothing, really.","Thank you. I'm proud of it too."],
 ["You ask for help","I'm sorry to be a burden.","I'd love your support with this."]];
-$("shift").innerHTML='<div class="top"><p>The moment</p><p>Doing, to earn worth</p><p>Being, from worth</p></div>'+moments.map(m=>`<div><p>${m[0]}</p><p class="do"><span>Doing, to earn worth</span>${m[1]}</p><p class="be"><span>Being, from worth</span>${m[2]}</p></div>`).join("");
+$("shift").innerHTML='<div class="top"><p>The moment</p><p>When I believe I’m not enough</p><p>When I believe I am enough</p></div>'+moments.map(m=>`<div><p>${m[0]}</p><p class="do"><span>When I believe I’m not enough</span>${m[1]}</p><p class="be"><span>When I believe I am enough</span>${m[2]}</p></div>`).join("");
 
 // Perfect day
 const parts=[
